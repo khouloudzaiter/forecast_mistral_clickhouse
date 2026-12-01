@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+artifacts/
+data/processed/*
+!data/processed/.gitkeep
+notebooks/*
+!notebooks/.gitkeep
+.ipynb_checkpoints/
+.DS_Store

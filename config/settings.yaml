@@ -1,0 +1,24 @@
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  sell_prices_file: sell_prices.csv
+  calendar_file: calendar.csv
+  sales_train_validation_file: sales_train_validation.csv
+  sales_train_evaluation_file: sales_train_evaluation.csv
+  # Number of item-store series to keep for the forecast (0 = all, ~30k).
+  # Use a small value for a quick run, set to 0 for the full M5 dataset.
+  n_series: 50
+  # Keep only the most recent `history_length` days (0 = full history).
+  history_length: 0
+
+model:
+  name: timestral
+  timestral_checkpoint: mistralai/Timestral-5M
+  device: auto
+  horizon: 28
+  freq: D
+  artifacts_dir: artifacts
+
+analysis:
+  output_dir: data/processed/plots
+  plot_format: png
